@@ -1,7 +1,5 @@
 ### Knowledge Base Ecommerce
 * [Datenschutz Gesetze](https://github.com/Digital-Swiss/Swiss-KMU-eCommerce-Bookmarks/wiki/Knowledge-Ecommerce-Schweiz#datenschutz-gesetze)
-  * [Bundesgesetz über den Datenschutz](https://www.admin.ch/opc/de/classified-compilation/19920153/index.html)
-  * [Verordnung zum Bundesgesetz über den Datenschutz](https://www.admin.ch/opc/de/classified-compilation/19930159/index.html)
 * [Frauengrößen umrechnen Schweiz](https://github.com/Digital-Swiss/Swiss-KMU-eCommerce-Bookmarks/wiki/Knowledge-Ecommerce-Schweiz#frauengr%C3%B6%C3%9Fen-umrechnen-schweiz)
 
 ### Money Land
