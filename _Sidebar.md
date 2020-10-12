@@ -4,3 +4,13 @@
 * [Kredite & Hypotheken](https://www.moneyland.ch/de/kredite-hypotheken)
 * [Anlegen & Vorsorge](https://www.moneyland.ch/de/anlegen-vorsorge)
 * [Telekom](https://www.moneyland.ch/de/telekom)
+
+### Swiss Business Service
+* [Alternative Bank Schweiz](https://github.com/Digital-Swiss/Swiss-KMU-eCommerce-Bookmarks/wiki/Swiss-Business-Service#alternative-bank-schweiz)
+* [SwissSign AG](https://github.com/Digital-Swiss/Swiss-KMU-eCommerce-Bookmarks/wiki/Swiss-Business-Service#swisssign-ag)
+* [Proton Technologies AG](https://github.com/Digital-Swiss/Swiss-KMU-eCommerce-Bookmarks/wiki/Swiss-Business-Service#proton-technologies-ag)
+* [Threema GmbH](https://github.com/Digital-Swiss/Swiss-KMU-eCommerce-Bookmarks/wiki/Swiss-Business-Service#threema-gmbh)
+* [Open Phone Net AG](https://github.com/Digital-Swiss/Swiss-KMU-eCommerce-Bookmarks/wiki/Swiss-Business-Service#open-phone-net-ag)
+
+###  Politik
+* [Digitale Gesellschaft](https://www.digitale-gesellschaft.ch/)
