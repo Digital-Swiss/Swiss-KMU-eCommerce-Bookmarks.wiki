@@ -1,3 +1,23 @@
+### Alternative Bank Schweiz
+![ABS](https://www.moneyland.ch/resources/media/cms/57028fb79aa86-abs-alternative-bank.jpg)
+
+> Die Alternative Bank ist eine sozial und ökologisch orientierte Bank,
+> die auf eine Gewinnmaximierung verzichtet.
+
+
+|  Gründungsjahr | Mitarbeiterzahl | Sprachen |  Standorte  |
+|:------:|:-----:|:------:|:-----:| 
+| 1990 | 111 |  Deutsch, Englisch, Französisch, Italienisch | Olten, Zürich, Lausanne, Genf. | 
+
+>  - https://www.moneyland.ch/de/alternative-bank
+
+
+### Kenn- und Kontonummern
+
+|  CH-Nummer |  Postkonto | SWIFT-BIC | BC-Nummer |
+|:------:|:-----:|:------:|:-----:| 
+|  CH-249.3.001.358-0 | 46-110-7 | ABSOCH22XXX | 839 |
+
 ## IP Telefonie
 
 ### Open Phone Net AG
