@@ -20,7 +20,50 @@
 |:------:|:-----:|:------:|:-----:| 
 |  CH-249.3.001.358-0 | 46-110-7 | ABSOCH22XXX | 839 |
 
-## IP Telefonie
+## Hosting
+
+### SwissSign AG
+
+0041 848 77 66 55
+
+* Sägereistrasse 25
+* Postfach
+* CH-8152 Glattbrugg
+* Kontaktaufnahme
+* 0041 848 77 66 55
+
+> https://www.swisssign.com/
+
+###  Proton Technologies AG
+* Route de la Galaise 32,
+* 1228 Plan-les-Ouates
+* Genf, Switzerland
+
+> https://protonmail.com/de/
+
+## NextCloud
+
+### Wölkli.ch
+
+
+> https://woelkli.com/de
+
+### Ops One AG
+* Weststrasse 77
+* 8003 Zürich
+* +41 58 255 00 22
+* team@opsone.ch
+> https://opsone.ch/de
+ 
+## Komunikation & IP Telefonie
+
+### Threema GmbH
+* Churerstrasse 82
+* 8808 Pfäffikon SZ
+* Schweiz
+* Firmennummer: CHE-221.440.104
+
+> https://threema.ch/de
 
 ### Open Phone Net AG
  - [Über uns](https://www.opennet.ch/page/website.aboutus)
